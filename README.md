@@ -29,6 +29,3 @@ It provides a complete authentication system suitable for modern web application
 ### 🚀 Summary
 
 This project is designed to serve as a production-ready authentication boilerplate for applications requiring secure and extensible user management.
-
-* write a **full README (setup, env, scripts, API routes)**
-* or turn this into a **GitHub-ready template repo structure**
